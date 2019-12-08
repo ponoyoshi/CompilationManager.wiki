@@ -12,8 +12,6 @@ Script actually include:
 3. Create a new project in storybrew that load your beatmap
 4. Place the CompilationManager.cs script in your project folder
 5. Add the effect in the effect windows & click on the gear icon
-6. This will generate a compilation.txt file in your folder, add your sections using this file
-7. Enjoy 😉 
 
 ### Example of txt configuration:
     startTime;endTime;artistName;songName;backgroundID;backgroundStyle
