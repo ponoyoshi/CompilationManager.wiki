@@ -11,5 +11,5 @@ Script actually include:
 2. Download the CompilationManager.cs script by downloading the ZIP archive of this git
 3. Create a new project in storybrew that load your beatmap
 4. Place the CompilationManager.cs script in your project folder
-5. Add the effect in the effect windows & click on the gear icon
+5. Add the effect in the effect windows
 ***
