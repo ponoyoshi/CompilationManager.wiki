@@ -6,12 +6,12 @@ Removing the first line is not recommended.
 
 ### Parameters description
 
-  startTime = the start time of your section (in ms)
-  endTime = the end time of your section (in ms)
-  artistName = the name of the current song artist
-  songName = the name of the current song
-  backgroundID = the ID of your background located in sb/bg folder ([info](https://github.com/ponoyoshi/CompilationManager/wiki/Add-Backgrounds)
-  backgroundStyle = the ID of the background style ([info](https://github.com/ponoyoshi/CompilationManager/wiki/Background-Styles-&-IDs)
+- startTime = the start time of your section (in ms)
+- endTime = the end time of your section (in ms)
+- artistName = the name of the current song artist
+- songName = the name of the current song
+- backgroundID = the ID of your background located in sb/bg folder ([info](https://github.com/ponoyoshi/CompilationManager/wiki/Add-Backgrounds))
+- backgroundStyle = the ID of the background style ([info](https://github.com/ponoyoshi/CompilationManager/wiki/Background-Styles-&-IDs))
 
 ### Example of txt configuration:
     startTime;endTime;artistName;songName;backgroundID;backgroundStyle
