@@ -12,10 +12,4 @@ Script actually include:
 3. Create a new project in storybrew that load your beatmap
 4. Place the CompilationManager.cs script in your project folder
 5. Add the effect in the effect windows & click on the gear icon
-
-### Example of txt configuration:
-    startTime;endTime;artistName;songName;backgroundID;backgroundStyle
-    10742;34208;testArtist1;testSong1;0;4
-    38458;63721;testArtist2;testSong2;1;8
-    68849;82848;testArtist3;testSong3;2;6
 ***
