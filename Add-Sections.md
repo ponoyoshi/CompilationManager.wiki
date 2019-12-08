@@ -4,7 +4,7 @@ This file is called compilation.txt (it's created as soon as you add the effect 
 Each line of the file is a new section of your compilation, you can add many sections as you want.
 Removing the first line is not recommended.
 
-### Parameters description
+### Parameters
 
 - startTime = the start time of your section (in ms)
 - endTime = the end time of your section (in ms)
