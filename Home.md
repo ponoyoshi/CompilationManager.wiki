@@ -14,4 +14,10 @@ Script actually include:
 5. Add the effect in the effect windows & click on the gear icon
 6. This will generate a compilation.txt file in your folder, add your sections using this file
 7. Enjoy 😉 
+
+Example of txt configuration:
+`startTime;endTime;artistName;songName;backgroundID;backgroundStyle`
+`10742;34208;testArtist1;testSong1;0;4`
+`38458;63721;testArtist2;testSong2;1;8`
+`68849;82848;testArtist3;testSong3;2;6`
 ***
