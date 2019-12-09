@@ -9,7 +9,7 @@ Script actually include:
 
 # HOW TO DOWNLOAD & SETUP
 1. Install storybrew editor: https://github.com/Damnae/storybrew/wiki/Getting-Started
-2. Download the CompilationManager.cs script by downloading the ZIP archive of this git
+2. Download the CompilationManager.cs script by getting the ZIP archive of this git
 3. Create a new project in storybrew that load your beatmap
 4. Place the CompilationManager.cs script in your project folder
 5. Add the effect in the effect windows
