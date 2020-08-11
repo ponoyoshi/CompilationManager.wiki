@@ -1,4 +1,3 @@
-![](https://i.imgur.com/7cQ1kwG.jpg)
 ***
 # ABOUT
 Compilation manager is a storybrew script that manage to setup easily storyboards for song compilations.
